@@ -43,7 +43,46 @@ Nesta etapa, utilizamos uma base de dados governamental previamente tratada para
 
 ## Parte 1: Tratamento de Dados e Modelagem no Excel
 Atividade iniciada com a extração de um dataset bruto da plataforma Kaggle. Os dados foram descompactados e estruturados no Excel convertendo o arquivo CSV (usando o recurso de dividir Texto para Colunas com separação por vírgula). Em seguida, foi construído um gráfico de dispersão mapeando as variáveis nos eixos X e Y, finalizando com a aplicação de uma linha de tendência (regressão linear) para a análise visual inicial.
+
 <img width="710" height="322" alt="image" src="https://github.com/user-attachments/assets/f05a8b30-8dad-40b9-83ad-6fbc36bd7f24" />
+
+## Parte 2: Automação e Validação no Google Colab (Python)
+Para fins de comparação entre ferramentas, o mesmo experimento foi replicado via programação. Foi aberto um novo notebook no Google Colab e, com o auxílio de IA, foi estruturado um código que importou os mesmos dados do Kaggle. O dataset foi transformado via código, gerando a plotagem de um novo gráfico de regressão linear que incluiu a análise com a raiz quadrada, permitindo validar e comparar os resultados obtidos anteriormente no Excel.
+
+<img width="941" height="558" alt="image" src="https://github.com/user-attachments/assets/d8f45169-bc8f-4973-93c8-0383d856c126" />
+
+# Atividade 8
+# Dashboard de Expectativa de Vida e Regressão Linear
+
+## Parte 1: Dashboard de Expectativa de Vida (Power BI)
+Com base nos dados coletados do portal Our World in Data, foi elaborado um dashboard executivo contendo três visualizações interativas. O painel apresenta a evolução histórica da expectativa de vida global através de um gráfico de linha e compara o ranking dos países com as maiores e menores médias utilizando gráficos de barras, aplicando filtros de temporalidade para garantir a consistência estatística da análise.
+
+
+<img width="1314" height="775" alt="imagem" src="https://github.com/user-attachments/assets/82d58349-9b88-4f39-9486-92afcc148b5d" />
+
+## Parte 2: Análise de Correlação - Horas de Estudo vs. Notas (Excel e Python)
+Extração de um dataset acadêmico do GitHub para testar a correlação entre o tempo de estudo e o desempenho. Foi construído um gráfico de dispersão com a aplicação de uma linha de tendência linear, comprovando visual e estatisticamente a hipótese de que mais horas de estudo estão associadas a notas maiores.  
+
+
+<img width="642" height="372" alt="image" src="https://github.com/user-attachments/assets/618e3a32-039a-48bd-a5bd-368e36357935" />
+
+Para validar o modelo criado no Excel, o processo estatístico foi replicado via código. A partir do mesmo link do GitHub, utilizou-se IA para gerar o script de plotagem. Após o refinamento manual do código para isolar apenas as variáveis necessárias (horas e notas), o script gerou o gráfico de regressão linear exibindo a equação e o coeficiente R, confirmando a exatidão dos resultados.
+
+
+<img width="899" height="553" alt="image" src="https://github.com/user-attachments/assets/f7234316-730d-4939-be00-a7b7446d4a05" />
+
+# Comparação entre os gráficos (Excel x Python)
+
+Os dois gráficos são praticamente iguais porque foram feitos usando a mesma base de dados (*Horas Estudadas vs. Nota do Exame*). Se olhar para os pontos espalhados no gráfico, eles estão exatamente nos mesmos lugares e mostram a mesma tendência: quanto mais horas de estudo, maior tende a ser a nota da prova.
+
+A pequena diferença nos números da equação e do $R^2$ acontece só pelo jeito que cada ferramenta calcula a regressão. No **Excel**, eu usei 100% dos dados juntos para gerar a linha de tendência ($y = 1,6341x + 23,618$ e $R^2 = 0,6033$). Já no **Python (Colab)**, os dados foram divididos entre treino e teste antes de calcular a reta ($y = 1,61x + 23,78$ e $R^2 = 0,6389$).
+
+No fim, mesmo com essa pequena diferença nos decimais por causa da divisão dos dados no código, os dois gráficos chegam no mesmo resultado e mostram a mesma relação entre as variáveis.
+
+
+
+
+
 
 
 
