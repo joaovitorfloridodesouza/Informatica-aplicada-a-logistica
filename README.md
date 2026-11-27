@@ -40,8 +40,11 @@ Nesta etapa, utilizamos uma base de dados governamental previamente tratada para
 
 # Atividade 7
 # Análise de Regressão Linear - Vendas de Sorvete (Kaggle)
+
+## Parte 1: Tratamento de Dados e Modelagem no Excel
 Atividade iniciada com a extração de um dataset bruto da plataforma Kaggle. Os dados foram descompactados e estruturados no Excel convertendo o arquivo CSV (usando o recurso de dividir Texto para Colunas com separação por vírgula). Em seguida, foi construído um gráfico de dispersão mapeando as variáveis nos eixos X e Y, finalizando com a aplicação de uma linha de tendência (regressão linear) para a análise visual inicial.
 <img width="710" height="322" alt="image" src="https://github.com/user-attachments/assets/f05a8b30-8dad-40b9-83ad-6fbc36bd7f24" />
+
 
 
 # Atividade prova  
