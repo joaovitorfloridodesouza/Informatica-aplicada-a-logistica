@@ -7,6 +7,9 @@ Trabalho de informatica
 * [Atividade 3](#Atividade-3)
 * [Atividade 4](#Atividade-4)
 * [Atividade 5](#Atividade-5)
+* [Atividade 6](#Atividade-6)
+* [Atividade 7](#Atividade-7)
+* [Atividade 8](#Atividade-8)
 
 # Atividade 1
 ## Apresentação Pessoal em equipe
