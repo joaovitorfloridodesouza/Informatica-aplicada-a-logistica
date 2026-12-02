@@ -81,14 +81,3 @@ Os dois gráficos são praticamente iguais porque foram feitos usando a mesma ba
 A pequena diferença nos números da equação e do $R^2$ acontece só pelo jeito que cada ferramenta calcula a regressão. No **Excel**, eu usei 100% dos dados juntos para gerar a linha de tendência ($y = 1,6341x + 23,618$ e $R^2 = 0,6033$). Já no **Python (Colab)**, os dados foram divididos entre treino e teste antes de calcular a reta ($y = 1,61x + 23,78$ e $R^2 = 0,6389$).
 
 No fim, mesmo com essa pequena diferença nos decimais por causa da divisão dos dados no código, os dois gráficos chegam no mesmo resultado e mostram a mesma relação entre as variáveis.
-
-
-
-
-
-
-
-
-# Atividade prova  
-## Prova gráfico linear
-<img width="1238" height="738" alt="image" src="https://github.com/user-attachments/assets/095813c7-9ce9-43f9-9fd3-290fa0d41126" />
